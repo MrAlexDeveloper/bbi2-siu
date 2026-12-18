@@ -1,4 +1,4 @@
-# ESZ7 Ground Unit
+# BBI-SIU Ground Unit
 
 ## 1. Project Purpose
 
@@ -6,12 +6,12 @@ Replacement for a ground unit equipped with pressure and weight sensors.
 This project runs on Xilinx Zynq 2023.2 Linux (ARMv7).
 (Theoretically, it can run on any Linux or Windows system.)
 
-## 2. esz7
+## 2. bbi-siu
 
 ```
-ESZ7 Ver. 2.1.1 Oct 16 2025 (built Oct 24 2025 11:28:22)
+BBI-SIU Ver. 2.1.1 Oct 16 2025 (built Oct 24 2025 11:28:22)
 
-Usage: esz7 [options] [-d <max_npnts>] [-v] [-h]
+Usage: bbi-siu [options] [-d <max_npnts>] [-v] [-h]
 Where options are:
 --mode <type>       - operating mode (supported types: Atlas, ADS, SureShot)
 --dump <type>       - save objects to files
@@ -20,12 +20,12 @@ Where options are:
 -h                  - help
 -v                  - version
 
-See esz7.cfg to set up the working configuration.
+See siu.cfg to set up the working configuration.
 
 Examples:
 
 ```
-$ ./esz7
+$ ./bbi-siu
 ```
 
 #### Operational Ports
@@ -47,7 +47,7 @@ Ports for interfacing with APS ADS (decoder) and SureShot:
 
 ## 3. Unfinished Features (Current Limitations)
 
-SureShot menu items supported by esz7:
+SureShot menu items supported by bbi-siu:
 
 #### MWD - MWD Selection
 
@@ -105,13 +105,13 @@ Note: The build procedure is also described in the **HowToBuild.txt** file for b
 
 1. Preparing the build
 
-`cd /.../esz7/`
+`cd /.../bbi-siu/`
 `cmake.exe -S .` -B build`
 
 2. Building the project
 
 ```
-cmake.exe --build debug -v --target esz7 -j4
+cmake.exe --build debug -v --target bbi-siu -j4
 ```
 
 3. Cleaning the project
@@ -146,5 +146,5 @@ or
 ## 6. Location of the compiled program
 
 ```
-$ ls -l build\esz7\*
+$ ls -l build\bbi-siu\*
 ```

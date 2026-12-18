@@ -1,4 +1,4 @@
-# ESZ7 Блок наземки
+# BBI-SIU Блок наземки
 
 ## 1. Назначение проекта
 
@@ -6,12 +6,12 @@
 Данный проект работает на  Xilinx Zynq 2023.2 Linux ARMv7.  
 (Теоретически может работать на любом Linux и Windows)
 
-## 2. esz7
+## 2. bbi-siu
 
 ```
-ESZ7 Ver. 2.1.1 Oct 16 2025 (built Oct 24 2025 11:28:22)
+BBI-SIU Ver. 2.1.1 Oct 16 2025 (built Oct 24 2025 11:28:22)
 
-Usage: esz7  \\\[options] \\\[-d <max\\\_npnts>] \\\[-v] \\\[-h]
+Usage: bbi-siu  \\\[options] \\\[-d <max\\\_npnts>] \\\[-v] \\\[-h]
 Where options are
     --mode <type>       - work mode, where type is Atlas, ADS, SureShot
     --dump <type>       - save obj to files. type: 1..3
@@ -19,13 +19,13 @@ Where options are
     -h                  - help
     -v                  - version
 
-see esz7.cfg to setup work configuration
+see bbi-siu.cfg to setup work configuration
 ```
 
 Примеры:
 
 ```
-$ ./esz7
+$ ./bbi-siu
 ```
 
 #### Рабочие порты
@@ -47,7 +47,7 @@ $ ./esz7
 
 ## 3. Недоделки (текущие особенности)
 
-Пункты меню в SureShot с которыми работает esz7:
+Пункты меню в SureShot с которыми работает bbi-siu:
 
 #### MWD - MWD Selection
 
@@ -107,12 +107,12 @@ sudo apt install -y gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf binutils-arm
 
 1. Подготовка сборки
 
-    `cd /.../esz7/ cmake.exe -S . -B build`
+    `cd /.../bbi-siu/ cmake.exe -S . -B build`
 
 2. Сборка проекта
 
 ```
-   cmake.exe --build debug -v --target esz7 -j4
+   cmake.exe --build debug -v --target bbi-siu -j4
    ```
 
 3. Очистка проекта
@@ -147,6 +147,6 @@ or
 ## 6. Место, где находится готовая программа
 
    ```
-      $ ls -l build\esz7\*
+      $ ls -l build\bbi-siu\*
       ```
 
